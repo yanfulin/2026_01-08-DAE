@@ -1,0 +1,18 @@
+
+policy_id: op-default-v1
+guardrail_policy:
+  latency_ms_p95: 80
+  jitter_ms_p95: 25
+  loss_pct_p95: 2.0
+bai_policy:
+  buckets:
+    - bucket_id: obh_safety_10m
+      scope: OBH
+      window_sec: 600
+      max_denies: 3
+      on_exceed: [notify_app, notify_soc]
+    - bucket_id: security_exception_10m
+      scope: IIR
+      window_sec: 600
+      max_denies: 2
+      on_exceed: [notify_soc]

@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react';
 import { Text, View, Button, ScrollView } from 'react-native';
 
 // IMPORTANT: replace with your PC IP when testing on phone
-const BASE_URL = "http://localhost:8000";
+const BASE_URL = "http://172.18.121.190:8000";
 
 export default function App() {
   const [tele, setTele] = useState(null);

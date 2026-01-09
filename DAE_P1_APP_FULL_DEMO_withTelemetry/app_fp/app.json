@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "DAE P1 Telemetry Demo",
+    "slug": "20280108",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yanfu.daep1fullapplive",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.yanfu.daep1fullapplive"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "03ee7bf8-980d-461e-aa9e-cf00c6c0785a"
+      }
+    },
+    "owner": "yanfu"
+  }
+}

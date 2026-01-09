@@ -1,4 +1,4 @@
-
+readme
 # DAE P1 CPE Core (PC Simulator) — Full P1 + Real Telemetry Sampler
 
 This build adds a **Telemetry Sampler** that collects real counters from the PC's Wi-Fi interface (best-effort),
